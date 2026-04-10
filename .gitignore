@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.php_cs.cache
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+Thumbs.db
